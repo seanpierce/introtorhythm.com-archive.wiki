@@ -5,7 +5,7 @@
 ### Sections
 * [Dependencies](https://github.com/seanpierce/introtorhythm.com/wiki/Dependencies)
 * [AWS Storage Integration](https://github.com/seanpierce/introtorhythm.com/wiki/AWS-Storage)
-* Environment Variable Management
+* [Environment Variable Management](https://github.com/seanpierce/introtorhythm.com/wiki/Environment-Variables)
 * SSL Certificates
 * Deployment Notes
 * TODOs and Considerations
