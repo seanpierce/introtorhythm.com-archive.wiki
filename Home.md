@@ -8,5 +8,5 @@
 * [Environment Variable Management](https://github.com/seanpierce/introtorhythm.com/wiki/Environment-Variables)
 * [Server Access](https://github.com/seanpierce/introtorhythm.com/wiki/Server-Access)
 * [SSL Certificates](https://github.com/seanpierce/introtorhythm.com/wiki/SSL-Certificates)
-* Deployment Notes
+* [Deployment Notes](https://github.com/seanpierce/introtorhythm.com/wiki/Deployments)
 * TODOs and Considerations
