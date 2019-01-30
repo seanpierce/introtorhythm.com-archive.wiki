@@ -1,3 +1,5 @@
+## Intro To Rhythm Wiki
+
 ![](https://user-images.githubusercontent.com/15679739/51948276-2236a400-23e5-11e9-9fb2-696f7beb8aeb.png)
 
 ### Sections
