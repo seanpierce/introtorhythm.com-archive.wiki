@@ -6,6 +6,7 @@ Streaming to this server requires a application called [butt](https://danielnoet
 
 ### icecast and ezstream
 * restart icecast service: `sudo /etc/init.d/icecast2 restart`
+* stop and start: replace "restart" with "stop" or "start" in the previous command
 
 The status of the stream can be called by parsing the json response from [http://live.introtorhythm.com:8000/status-json.xsl](http://live.introtorhythm.com:8000/status-json.xsl).
 
