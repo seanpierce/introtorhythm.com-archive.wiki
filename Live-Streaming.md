@@ -14,9 +14,4 @@ Streaming to this server requires a application called [butt](https://danielnoet
 The status of the stream can be called by parsing the json response from [http://live.introtorhythm.com:8000/status-json.xsl](http://live.introtorhythm.com:8000/status-json.xsl).
 
 ### TOODs
-* Create a front-end method which calls the streaming url at some interval to check for the status of the live stream.
-    * if a live stream is available, indicate that to the user by displaying some call-to-action, ie: "Now Live!"
-    * Allow the user to click through to the streaming url from the aforementioned call-to-action
-    * if the stream is not active, take no action
-* butt allows for the entry of track names. Consider adding track names to the site in real time.
-* purchase single-domain SSL certificate for live.introtorhythm.com
+N/A
