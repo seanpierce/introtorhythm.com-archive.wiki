@@ -13,7 +13,7 @@ Streaming to this server requires applications:
     * `ezstream -c /path/to/config.xml &` (will run in the background forever - damn near impossible to stop)
     * `ezstream -c /path/to/config.xml` (will run for the duration of the terminal's life)
 
-The status of the stream can be called by parsing the json response from [live.introtorhythm.com:8000/status-json.xsl](http://live.introtorhythm.com:8000/status-json.xsl) and [live.introtorhythm.com:8433/status-json.xsl](https://live.introtorhythm.com:8433/status-json.xsl) respectively.
+The status of the stream can be called by parsing the json response from [live.introtorhythm.com:8000/status-json.xsl](http://live.introtorhythm.com:8000/status-json.xsl) and [live.introtorhythm.com:8443/status-json.xsl](https://live.introtorhythm.com:8443/status-json.xsl) respectively.
 
 ### TOODs
 N/A
