@@ -10,7 +10,7 @@ Streaming to this server requires applications:
 * restart icecast service: `sudo /etc/init.d/icecast2 restart`
 * stop and start: replace "restart" with "stop" or "start" in the previous command
 * start an ezstream service ([see docs](http://www.dataparadis.net/osp/gnu-linux-server/audio-gnu-linux-server/ezstream-icecast2-headless-audio-server/)):
-    * `ezstream -c /path/to/config.xml &` (will run in the background forever - damn near impossible to stop)
+    * `ezstream -c /path/to/config.xml &` (will run in the background forever - see below)
     * `ezstream -c /path/to/config.xml` (will run for the duration of the terminal's life)
 
 Stop an ezstream process in the terminal by finding the process' PID `$ ps -eaf | grep ezstream` then `$ kill [the PID]`
