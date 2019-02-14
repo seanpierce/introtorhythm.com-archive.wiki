@@ -13,7 +13,11 @@ Streaming to this server requires applications:
     * `ezstream -c /path/to/config.xml &` (will run in the background forever - damn near impossible to stop)
     * `ezstream -c /path/to/config.xml` (will run for the duration of the terminal's life)
 
+Stop an ezstream process in the terminal by finding the process' PID `$ ps -eaf | grep ezstream` then `$ kill [the PID]`
+
 The status of the stream can be called by parsing the json response from [live.introtorhythm.com:8000/status-json.xsl](http://live.introtorhythm.com:8000/status-json.xsl) and [live.introtorhythm.com:8443/status-json.xsl](https://live.introtorhythm.com:8443/status-json.xsl) respectively.
+
+More ezstream documentation can be found [here](https://www.mankier.com/1/ezstream).
 
 ### TOODs
 N/A
