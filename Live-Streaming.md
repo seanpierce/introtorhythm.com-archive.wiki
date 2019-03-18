@@ -2,7 +2,7 @@
 
 [live.introtorhythm.com:8000/stream](http://live.introtorhythm.com:8000/stream) and [live.introtorhythm.com:8433/stream](https://live.introtorhythm.com:8433/stream) are the urls that points to Intro To Rhythm's live stream. Port `8443` is the secure streaming url that should be used in all cases. Streams are managed using [icecast2](http://icecast.org/) installed on an Ubuntu server, separate from the server that hosts introtorhtyhm.com. The streaming urls opens an audio player in-browser and launches the stream automatically.
 
-Streaming to this server requires applications:
+Streaming to this server requires one of two applications:
 1. [butt](https://danielnoethen.de/) can be configured to allow a connection to the server. When a streamer is ready to stream, they'll begin the stream from this application, which will update the status of the stream on the server and commence real-time streaming.
 2. [ezstream](http://icecast.org/ezstream/) can be configured to stream a playlist directly to an icecast server through the command line (see below).
 
